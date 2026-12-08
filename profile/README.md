@@ -27,8 +27,8 @@ The goal is simple and brutal: **Build and launch a tech product every 30 days i
 | **Aug** | [PlatoPlan](https://github.com/marabunta-labs/platoplan) | Meal planner with smart shopping lists | 🟢 Launched |
 | **Sep** | [CumplePing](https://github.com/marabunta-labs/cumpleping) | Telegram bot for birthday reminders | 🟢 Launched |
 | **Oct** | [Face Brawl](https://github.com/marabunta-labs/face-brawl) | Browser fighting game where your photo becomes a pixel-art fighter | 🟢 Launched |
-| **Nov** | ??? | Web Game | 🔒 Locked |
-| **Dec** | ??? | **Grand Finale** | 🔒 Locked |
+| **Nov** | [Poyo](https://github.com/marabunta-labs/poyo) | Map of benches and places to sit, with walking routes | 🟢 Launched |
+| **Dec** | Control Panel | Mission control for every Marabunta Labs project | 🟡 Building |
 
 ---
 
