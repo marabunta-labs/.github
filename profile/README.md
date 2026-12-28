@@ -11,6 +11,20 @@ Welcome to **Marabunta Labs**, my personal experimentation laboratory. Just like
 
 ---
 
+## 🧪 New projects
+
+| Project | Description |
+| :--- | :--- |
+| [Lavatype](https://marabunta-labs.vercel.app/projects/lavatype) | Messages made of simulated lava lamp wax |
+| [Poké Runner](https://marabunta-labs.vercel.app/projects/poke-runner) | Unofficial browser and offline runner game |
+| [Parle et joue](https://marabunta-labs.vercel.app/projects/parle-et-joue) | Voice-controlled games for French classes |
+| [Puntitos](https://marabunta-labs.vercel.app/projects/puntitos) | Turn drawings into printable connect-the-dots puzzles |
+| [Destinos Docentes](https://marabunta-labs.vercel.app/projects/destinos-docentes) | Explore schools in Spain and compare routes |
+| [JSON Lens](https://marabunta-labs.vercel.app/projects/json-lens) | Validate, format and compare JSON in VS Code |
+| [SQL DBMap](https://marabunta-labs.vercel.app/projects/sql-dbmap) | Interactive database diagrams from SQL files in VS Code |
+
+---
+
 ## 🚀 The 2026 challenge
 
 In 2026 I took on the challenge of building and launching **12 projects in 12 months**. It is now complete; Marabunta Labs continues beyond the monthly challenge.
@@ -29,18 +43,6 @@ In 2026 I took on the challenge of building and launching **12 projects in 12 mo
 | **Oct** | [Face Brawl](https://github.com/marabunta-labs/face-brawl) | Browser fighting game where your photo becomes a pixel-art fighter | 🟢 Launched |
 | **Nov** | [Poyo](https://github.com/marabunta-labs/poyo) | Map of benches and places to sit, with walking routes | 🟢 Launched |
 | **Dec** | [Control Panel](https://marabunta-labs.vercel.app/projects/control-panel) | Private mission control for Marabunta Labs projects | 🟢 Launched |
-
-## 🧪 More projects
-
-| Project | Description |
-| :--- | :--- |
-| [JSON Lens](https://marabunta-labs.vercel.app/projects/json-lens) | Validate, format and compare JSON in VS Code |
-| [SQL DBMap](https://marabunta-labs.vercel.app/projects/sql-dbmap) | Interactive database diagrams from SQL files in VS Code |
-| [Puntitos](https://marabunta-labs.vercel.app/projects/puntitos) | Turn drawings into printable connect-the-dots puzzles |
-| [Lavatype](https://marabunta-labs.vercel.app/projects/lavatype) | Messages made of simulated lava lamp wax |
-| [Poké Runner](https://marabunta-labs.vercel.app/projects/poke-runner) | Unofficial browser and offline runner game |
-| [Destinos Docentes](https://marabunta-labs.vercel.app/projects/destinos-docentes) | Explore schools in Spain and compare routes |
-| [Parle et joue](https://marabunta-labs.vercel.app/projects/parle-et-joue) | Voice-controlled games for French classes |
 
 ---
 
