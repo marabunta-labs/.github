@@ -17,7 +17,6 @@ Welcome to **Marabunta Labs**, my personal experimentation laboratory. Just like
 | :--- | :--- |
 | [Lavatype](https://marabunta-labs.vercel.app/projects/lavatype) | Messages made of simulated lava lamp wax |
 | [Poké Runner](https://marabunta-labs.vercel.app/projects/poke-runner) | Unofficial browser and offline runner game |
-| [Parle et joue](https://marabunta-labs.vercel.app/projects/parle-et-joue) | Voice-controlled games for French classes |
 | [Puntitos](https://marabunta-labs.vercel.app/projects/puntitos) | Turn drawings into printable connect-the-dots puzzles |
 | [Destinos Docentes](https://marabunta-labs.vercel.app/projects/destinos-docentes) | Explore schools in Spain and compare routes |
 | [JSON Lens](https://marabunta-labs.vercel.app/projects/json-lens) | Validate, format and compare JSON in VS Code |
