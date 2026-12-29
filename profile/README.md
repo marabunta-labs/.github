@@ -17,6 +17,7 @@ Welcome to **Marabunta Labs**, my personal experimentation laboratory. Just like
 | :--- | :--- |
 | [Only1](https://marabunta-labs.vercel.app/projects/only1) | Turn your pictures into a find-the-match card game |
 | [Lavatype](https://marabunta-labs.vercel.app/projects/lavatype) | Messages made of simulated lava lamp wax |
+| [Poké Arena](https://marabunta-labs.vercel.app/projects/poke-arena) | Unofficial Pokémon battles in your browser |
 | [Poké Runner](https://marabunta-labs.vercel.app/projects/poke-runner) | Unofficial browser and offline runner game |
 | [Puntitos](https://marabunta-labs.vercel.app/projects/puntitos) | Turn drawings into printable connect-the-dots puzzles |
 | [Destinos Docentes](https://marabunta-labs.vercel.app/projects/destinos-docentes) | Explore schools in Spain and compare routes |
