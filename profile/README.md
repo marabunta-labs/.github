@@ -15,6 +15,7 @@ Welcome to **Marabunta Labs**, my personal experimentation laboratory. Just like
 
 | Project | Description |
 | :--- | :--- |
+| [Mazelets](https://marabunta-labs.vercel.app/projects/mazelets) | Turn any drawing into a printable maze |
 | [Only1](https://marabunta-labs.vercel.app/projects/only1) | Turn your pictures into a find-the-match card game |
 | [Lavatype](https://marabunta-labs.vercel.app/projects/lavatype) | Messages made of simulated lava lamp wax |
 | [Poké Arena](https://marabunta-labs.vercel.app/projects/poke-arena) | Unofficial Pokémon battles in your browser |
